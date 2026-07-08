@@ -46,6 +46,12 @@
         padding: 0;
       }
 
+      html, body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+      }
+
       html {
         scroll-behavior: smooth;
         background-color: var(--white);
@@ -1388,38 +1394,35 @@
 
       /* --- ELEGANT KEYFRAMES & TRANSITIONS --- */
       @keyframes kenBurns {
-        0% { transform: scale(1) translate(0, 0); }
-        100% { transform: scale(1.10) translate(-0.8%, -0.5%); }
+        0% { transform: scale3d(1, 1, 1) translate3d(0, 0, 0); }
+        100% { transform: scale3d(1.10, 1.10, 1) translate3d(-0.8%, -0.5%, 0); }
       }
 
       /* --- SCROLL REVEAL UTILITIES --- */
       .reveal {
         opacity: 0;
-        transform: translateY(30px);
+        transform: translate3d(0, 30px, 0);
         transition: opacity 1.2s cubic-bezier(0.16, 1, 0.3, 1), 
                     transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
-        will-change: opacity, transform;
       }
 
       .reveal-left {
         opacity: 0;
-        transform: translateX(-40px);
+        transform: translate3d(-40px, 0, 0);
         transition: opacity 1.2s cubic-bezier(0.16, 1, 0.3, 1), 
                     transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
-        will-change: opacity, transform;
       }
 
       .reveal-right {
         opacity: 0;
-        transform: translateX(40px);
+        transform: translate3d(40px, 0, 0);
         transition: opacity 1.2s cubic-bezier(0.16, 1, 0.3, 1), 
                     transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
-        will-change: opacity, transform;
       }
 
       .reveal.active, .reveal-left.active, .reveal-right.active {
         opacity: 1;
-        transform: translate(0, 0);
+        transform: translate3d(0, 0, 0);
       }
 
       /* Staggered Delay Helpers */
@@ -2115,13 +2118,30 @@
     <!-- Scroll-controlled sticky navbar class inject (Inline safe effect) -->
     <script>
       // Subtle header dynamic behavior
-      window.addEventListener('scroll', function() {
+      document.addEventListener('DOMContentLoaded', function() {
         const header = document.getElementById('header');
+        let isScrolled = false;
+
+        // Run an initial check in case page starts scrolled
         if (window.scrollY > 50) {
           header.classList.add('scrolled');
-        } else {
-          header.classList.remove('scrolled');
+          isScrolled = true;
         }
+
+        window.addEventListener('scroll', function() {
+          const scrollY = window.scrollY;
+          if (scrollY > 50) {
+            if (!isScrolled) {
+              header.classList.add('scrolled');
+              isScrolled = true;
+            }
+          } else {
+            if (isScrolled) {
+              header.classList.remove('scrolled');
+              isScrolled = false;
+            }
+          }
+        }, { passive: true });
       });
 
       // Smooth premium scroll-reveal observer
