@@ -1,0 +1,6 @@
+{
+  "name": "7 Stodoła",
+  "description": "Wyjątkowa, luksusowa strona internetowa One Page Premium dla butikowego hotelu 7 Stodoła w sercu Kociewia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

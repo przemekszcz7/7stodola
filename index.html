@@ -1,0 +1,2150 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>7 Stodoła | Luksusowy Hotel Butikowy Kociewie</title>
+    <meta name="description" content="Wyjątkowa, luksusowa oaza spokoju w sercu Kociewia. Kameralny hotel butikowy 7 Stodoła — basen, sauny, regionalne smaki i luksus ukryty w naturze." />
+    
+    <!-- Open Graph for Premium SEO -->
+    <meta property="og:title" content="7 Stodoła | Luksusowy Hotel Butikowy" />
+    <meta property="og:description" content="Zatrzymaj się tam, gdzie czas płynie wolniej. Odkryj wyjątkowe klimatyczne stodoły, kryty basen i sauny." />
+    <meta property="og:image" content="https://i.ibb.co/y981mx8/557597116-122156305964873649-4942263211220013409-n.jpg" />
+    <meta property="og:type" content="website" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="https://i.ibb.co/PR41MdC/497906737-122101164230873649-6501371527824360355-n.jpg" />
+
+    <!-- Google Fonts: Cormorant Garamond for Editorial Luxury, Inter for Modernist Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Inter:wght@200;300;400;500;600&display=swap" rel="stylesheet" />
+
+    <style>
+      /* --- PREMIUM RESETS & VARIABLES --- */
+      :root {
+        --gold: #ecc88a;
+        --gold-dark: #b8955a;
+        --gold-light: #f7e6c9;
+        --black: #000000;
+        --white: #fdfdfe;
+        --charcoal: #111111;
+        --charcoal-light: #1c1c1c;
+        --sand: #f5efe6;
+        --beige: #faf7f2;
+        --timber: #dfd5c6;
+        
+        --font-serif: 'Cormorant Garamond', Georgia, serif;
+        --font-sans: 'Inter', -apple-system, sans-serif;
+        --transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+        --container-w: 1280px;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        background-color: var(--white);
+        color: var(--black);
+        font-family: var(--font-sans);
+        font-weight: 300;
+        line-height: 1.7;
+      }
+
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: var(--black);
+      }
+      ::-webkit-scrollbar-thumb {
+        background: var(--gold);
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: var(--timber);
+      }
+
+      /* --- TYPOGRAPHY UTILITIES --- */
+      .serif { font-family: var(--font-serif); }
+      .sans { font-family: var(--font-sans); }
+      .italic { font-style: italic; }
+      
+      .display-title {
+        font-family: var(--font-serif);
+        font-size: clamp(3rem, 7vw, 6.5rem);
+        line-height: 1.05;
+        font-weight: 300;
+        letter-spacing: -0.01em;
+      }
+
+      .section-title {
+        font-family: var(--font-serif);
+        font-size: clamp(2.2rem, 5vw, 3.8rem);
+        line-height: 1.15;
+        font-weight: 300;
+        letter-spacing: -0.01em;
+        margin-bottom: 1.5rem;
+      }
+
+      .category-tag {
+        font-family: var(--font-sans);
+        font-size: 0.75rem;
+        font-weight: 500;
+        text-transform: uppercase;
+        letter-spacing: 0.25em;
+        color: var(--gold-dark);
+        display: inline-block;
+        margin-bottom: 1rem;
+      }
+
+      /* --- LAYOUTS --- */
+      .container {
+        width: 100%;
+        max-width: var(--container-w);
+        margin: 0 auto;
+        padding: 0 2.5rem;
+      }
+
+      .section-padding {
+        padding: clamp(5rem, 10vw, 9rem) 0;
+      }
+
+      .grid-2 {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 3rem;
+      }
+      @media (min-width: 768px) {
+        .grid-2 { grid-template-columns: 1fr 1fr; gap: 4rem; }
+      }
+
+      /* --- BUTTONS --- */
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 1.1rem 2.4rem;
+        font-family: var(--font-sans);
+        font-size: 0.8rem;
+        font-weight: 500;
+        text-transform: uppercase;
+        letter-spacing: 0.15em;
+        text-decoration: none;
+        border-radius: 0;
+        transition: var(--transition);
+        cursor: pointer;
+        border: 1px solid transparent;
+      }
+
+      .btn-gold {
+        background-color: var(--gold);
+        color: var(--black);
+        box-shadow: 0 4px 14px rgba(236, 200, 138, 0.15);
+      }
+      .btn-gold:hover {
+        background-color: var(--black);
+        color: var(--gold);
+        border-color: var(--gold);
+        transform: translateY(-2px);
+        box-shadow: 0 10px 20px rgba(236, 200, 138, 0.25);
+      }
+
+      .btn-outline {
+        background-color: transparent;
+        color: var(--white);
+        border: 1px solid rgba(255, 255, 255, 0.4);
+      }
+      .btn-outline:hover {
+        background-color: var(--white);
+        color: var(--black);
+        border-color: var(--white);
+        transform: translateY(-2px);
+      }
+
+      /* --- HEADER & NAVIGATION --- */
+      header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 100;
+        background: rgba(253, 253, 254, 0.03);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+        transition: var(--transition);
+      }
+      
+      header.scrolled {
+        background: rgba(0, 0, 0, 0.92);
+        border-bottom: 1px solid rgba(236, 200, 138, 0.15);
+      }
+
+      .nav-container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 100px;
+        transition: var(--transition);
+      }
+      header.scrolled .nav-container {
+        height: 80px;
+      }
+
+      .nav-links {
+        display: none;
+        align-items: center;
+        gap: 2.2rem;
+        list-style: none;
+      }
+      @media (min-width: 1024px) {
+        .nav-links { display: flex; }
+      }
+
+      .nav-links.left { justify-content: flex-end; width: 40%; }
+      .nav-links.right { justify-content: flex-start; width: 40%; }
+
+      .nav-links a {
+        color: rgba(255, 255, 255, 0.85);
+        text-decoration: none;
+        font-size: 0.75rem;
+        font-weight: 400;
+        text-transform: uppercase;
+        letter-spacing: 0.18em;
+        transition: var(--transition);
+        position: relative;
+      }
+      header.scrolled .nav-links a {
+        color: rgba(253, 253, 254, 0.9);
+      }
+      .nav-links a::after {
+        content: '';
+        position: absolute;
+        bottom: -6px;
+        left: 0;
+        width: 0;
+        height: 1px;
+        background-color: var(--gold);
+        transition: var(--transition);
+      }
+      .nav-links a:hover {
+        color: var(--gold);
+      }
+      .nav-links a:hover::after {
+        width: 100%;
+      }
+
+      /* Logo Circle Frame */
+      .logo-frame {
+        width: 68px;
+        height: 68px;
+        border-radius: 50%;
+        border: 2px solid var(--gold);
+        padding: 2px;
+        background-color: var(--black);
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: var(--transition);
+        box-shadow: 0 0 15px rgba(236, 200, 138, 0.2);
+        z-index: 101;
+      }
+      header.scrolled .logo-frame {
+        width: 58px;
+        height: 58px;
+        border-color: var(--gold-dark);
+      }
+      .logo-frame img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 50%;
+        transition: var(--transition);
+      }
+      .logo-frame:hover {
+        transform: rotate(10deg) scale(1.05);
+        border-color: var(--white);
+      }
+
+      /* Mobile Hamburger Trigger */
+      .hamburger-btn {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        cursor: pointer;
+        z-index: 101;
+      }
+      @media (min-width: 1024px) {
+        .hamburger-btn { display: none; }
+      }
+      .hamburger-line {
+        width: 26px;
+        height: 1px;
+        background-color: var(--white);
+        transition: var(--transition);
+      }
+      
+      /* Pure CSS Hamburger Checkbox Hack */
+      #mobile-nav-toggle {
+        display: none;
+      }
+      #mobile-nav-toggle:checked ~ header .hamburger-line:nth-child(1) {
+        transform: translateY(7px) rotate(45deg);
+        background-color: var(--gold);
+      }
+      #mobile-nav-toggle:checked ~ header .hamburger-line:nth-child(2) {
+        opacity: 0;
+      }
+      #mobile-nav-toggle:checked ~ header .hamburger-line:nth-child(3) {
+        transform: translateY(-7px) rotate(-45deg);
+        background-color: var(--gold);
+      }
+
+      /* Mobile Menu Overlay */
+      .mobile-menu-overlay {
+        position: fixed;
+        inset: 0;
+        background-color: rgba(0, 0, 0, 0.98);
+        z-index: 95;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 2rem;
+        opacity: 0;
+        pointer-events: none;
+        transition: var(--transition);
+      }
+      #mobile-nav-toggle:checked ~ .mobile-menu-overlay {
+        opacity: 1;
+        pointer-events: auto;
+      }
+      .mobile-menu-overlay a {
+        font-family: var(--font-serif);
+        font-size: 2rem;
+        color: var(--white);
+        text-decoration: none;
+        letter-spacing: 0.1em;
+        transition: var(--transition);
+      }
+      .mobile-menu-overlay a:hover {
+        color: var(--gold);
+        transform: translateY(-4px);
+      }
+
+      /* --- HERO SECTION --- */
+      .hero {
+        height: 100vh;
+        min-height: 650px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        text-align: center;
+        color: var(--white);
+        padding-top: 100px;
+        overflow: hidden;
+      }
+
+      .hero-bg {
+        position: absolute;
+        inset: 0;
+        background: url('https://i.ibb.co/y981mx8/557597116-122156305964873649-4942263211220013409-n.jpg') no-repeat center center;
+        background-size: cover;
+        z-index: 1;
+        animation: kenBurns 28s ease-in-out infinite alternate;
+        will-change: transform;
+      }
+
+      .hero-overlay {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(to bottom, rgba(0,0,0,0.65) 0%, rgba(0,0,0,0.5) 50%, rgba(0,0,0,0.85) 100%);
+        z-index: 2;
+      }
+
+      .hero-content {
+        max-width: 820px;
+        z-index: 10;
+        padding: 0 2rem;
+        animation: heroFadeIn 1.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      }
+
+      @keyframes heroFadeIn {
+        from { opacity: 0; transform: translateY(30px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+
+      .hero-tag {
+        font-family: var(--font-sans);
+        font-size: 0.8rem;
+        letter-spacing: 0.4em;
+        text-transform: uppercase;
+        color: var(--gold);
+        margin-bottom: 1.5rem;
+        display: block;
+      }
+
+      .hero-title {
+        font-weight: 300;
+        margin-bottom: 1.5rem;
+        text-shadow: 0 2px 20px rgba(0,0,0,0.3);
+      }
+
+      .hero-subtitle {
+        font-family: var(--font-serif);
+        font-size: clamp(1.4rem, 3.5vw, 2.2rem);
+        color: var(--white);
+        font-style: italic;
+        font-weight: 300;
+        margin-bottom: 2rem;
+        opacity: 0.95;
+      }
+
+      .hero-description {
+        font-size: clamp(0.95rem, 1.8vw, 1.15rem);
+        line-height: 1.8;
+        font-weight: 300;
+        color: rgba(255, 255, 255, 0.85);
+        margin-bottom: 3.2rem;
+        max-width: 720px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .hero-btns {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.5rem;
+        justify-content: center;
+      }
+
+      /* CSS-only Scroll Indicator */
+      .scroll-indicator {
+        position: absolute;
+        bottom: 3.5rem;
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.8rem;
+        opacity: 0.7;
+        z-index: 10;
+        text-decoration: none;
+      }
+      .scroll-text {
+        font-family: var(--font-sans);
+        font-size: 0.65rem;
+        text-transform: uppercase;
+        letter-spacing: 0.35em;
+        color: var(--white);
+      }
+      .scroll-track {
+        width: 1px;
+        height: 50px;
+        background: linear-gradient(to bottom, var(--gold), transparent);
+        position: relative;
+        overflow: hidden;
+      }
+      .scroll-bullet {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 15px;
+        background-color: var(--white);
+        animation: scrollPulse 2s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+      }
+      @keyframes scrollPulse {
+        0% { transform: translateY(-20px); opacity: 0; }
+        30% { opacity: 1; }
+        100% { transform: translateY(50px); opacity: 0; }
+      }
+
+      /* --- O NAS SECTION (Asymmetric, Wood Panel CSS) --- */
+      .about {
+        background-color: var(--white);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .about-layout {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 4rem;
+        align-items: center;
+      }
+      @media (min-width: 1024px) {
+        .about-layout { grid-template-columns: 1.1fr 0.9fr; gap: 6rem; }
+      }
+
+      .about-text {
+        position: relative;
+      }
+
+      .slow-life-block {
+        border-left: 2px solid var(--gold);
+        padding-left: 2rem;
+        margin: 2.5rem 0;
+      }
+
+      .slow-life-word {
+        display: block;
+        font-family: var(--font-serif);
+        font-style: italic;
+        line-height: 1.1;
+        letter-spacing: -0.01em;
+      }
+      .slow-life-word-1 { font-size: 2.2rem; color: var(--gold-dark); margin-bottom: 0.4rem; }
+      .slow-life-word-2 { font-size: 3rem; color: var(--black); margin-bottom: 0.4rem; }
+      .slow-life-word-3 { font-size: 3.5rem; color: var(--gold); }
+
+      /* Visual Architecture Block with CSS Wood Slats Wall */
+      .about-visual {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+      }
+
+      /* Vertical timber screen effect in pure CSS */
+      .timber-wall {
+        width: 100%;
+        max-width: 440px;
+        height: 520px;
+        background: repeating-linear-gradient(
+          90deg,
+          var(--timber) 0px,
+          var(--timber) 10px,
+          var(--sand) 10px,
+          var(--sand) 22px
+        );
+        border: 1px solid rgba(0, 0, 0, 0.05);
+        border-radius: 4px;
+        box-shadow: inset 0 0 30px rgba(0,0,0,0.06), 0 30px 60px rgba(0,0,0,0.08);
+        padding: 2.5rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+      }
+
+      .timber-wall::before {
+        content: '';
+        position: absolute;
+        inset: 12px;
+        border: 1px solid rgba(236, 200, 138, 0.4);
+        pointer-events: none;
+      }
+
+      /* Elegant white architectural card floating in front of timber slats */
+      .blueprint-card {
+        background-color: var(--white);
+        padding: 2.5rem 2rem;
+        border-radius: 2px;
+        box-shadow: 0 25px 50px rgba(0,0,0,0.15);
+        text-align: center;
+        z-index: 5;
+        max-width: 320px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1.5rem;
+        border: 1px solid rgba(236, 200, 138, 0.2);
+        transition: var(--transition);
+      }
+      .blueprint-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 35px 65px rgba(0,0,0,0.22);
+      }
+
+      /* Minimalist Pitch Roof House Silhouette in Line Art SVG */
+      .architect-svg {
+        width: 110px;
+        height: 110px;
+      }
+      .architect-svg path, .architect-svg line, .architect-svg circle {
+        stroke: var(--black);
+        stroke-width: 1;
+        fill: none;
+      }
+      .architect-svg .gold-accent {
+        stroke: var(--gold-dark);
+      }
+
+      .blueprint-title {
+        font-family: var(--font-serif);
+        font-size: 1.5rem;
+        font-weight: 300;
+        letter-spacing: 0.02em;
+        color: var(--black);
+      }
+
+      .blueprint-label {
+        font-size: 0.65rem;
+        text-transform: uppercase;
+        letter-spacing: 0.22em;
+        color: var(--gold-dark);
+        font-weight: 500;
+      }
+
+      /* --- DLACZEGO WARTO SECTION --- */
+      .amenities {
+        background-color: var(--sand);
+      }
+
+      .amenities-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+        margin-top: 4rem;
+      }
+      @media (min-width: 640px) {
+        .amenities-grid { grid-template-columns: repeat(3, 1fr); }
+      }
+      @media (min-width: 1024px) {
+        .amenities-grid { grid-template-columns: repeat(5, 1fr); }
+      }
+
+      .amenity-card {
+        background-color: var(--white);
+        border: 1px solid rgba(236, 200, 138, 0.15);
+        padding: 2.2rem 1.5rem;
+        text-align: center;
+        transition: var(--transition);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1.2rem;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.02);
+      }
+      .amenity-card:hover {
+        transform: translateY(-6px);
+        background-color: var(--black);
+        color: var(--white);
+        border-color: var(--gold);
+        box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+      }
+
+      .amenity-icon-box {
+        width: 50px;
+        height: 50px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--gold-dark);
+        transition: var(--transition);
+      }
+      .amenity-card:hover .amenity-icon-box {
+        color: var(--gold);
+        transform: scale(1.1);
+      }
+      .amenity-icon-box svg {
+        width: 100%;
+        height: 100%;
+      }
+
+      .amenity-title {
+        font-family: var(--font-sans);
+        font-size: 0.85rem;
+        font-weight: 500;
+        text-transform: uppercase;
+        letter-spacing: 0.12em;
+      }
+
+      .amenity-desc {
+        font-size: 0.8rem;
+        color: rgba(0, 0, 0, 0.6);
+        font-weight: 300;
+        line-height: 1.5;
+        transition: var(--transition);
+      }
+      .amenity-card:hover .amenity-desc {
+        color: rgba(255, 255, 255, 0.7);
+      }
+
+      /* --- MIEJSCE SECTION (Atmospheric Editorial Dark Mode) --- */
+      .atmosphere {
+        background-color: var(--black);
+        color: var(--white);
+        position: relative;
+        overflow: hidden;
+      }
+
+      /* Slow wood slats texture background (opacity 5%) */
+      .slats-overlay {
+        position: absolute;
+        inset: 0;
+        background: repeating-linear-gradient(
+          90deg,
+          rgba(223, 213, 198, 0.03) 0px,
+          rgba(223, 213, 198, 0.03) 12px,
+          transparent 12px,
+          transparent 24px
+        );
+        pointer-events: none;
+      }
+
+      .atmosphere-content {
+        position: relative;
+        z-index: 10;
+      }
+
+      .atmosphere-quote {
+        font-family: var(--font-serif);
+        font-size: clamp(1.8rem, 4.5vw, 2.8rem);
+        line-height: 1.35;
+        font-weight: 300;
+        color: var(--timber);
+        border-left: 2px solid var(--gold);
+        padding-left: 2.2rem;
+        margin-top: 2rem;
+      }
+
+      .accent-line {
+        width: 120px;
+        height: 1px;
+        background-color: var(--gold);
+        margin: 2rem 0;
+      }
+
+      .atmosphere-grid-text {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+        margin-top: 4rem;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        padding-top: 3.5rem;
+      }
+      @media (min-width: 768px) {
+        .atmosphere-grid-text { grid-template-columns: repeat(3, 1fr); }
+      }
+
+      .atmosphere-block h3 {
+        font-family: var(--font-serif);
+        font-size: 1.8rem;
+        color: var(--gold);
+        font-weight: 300;
+        margin-bottom: 0.8rem;
+      }
+      .atmosphere-block p {
+        color: rgba(255, 255, 255, 0.7);
+        font-size: 0.95rem;
+        font-weight: 300;
+      }
+
+      /* --- ATRAKCJE SECTION (Custom Individual Layout Grid) --- */
+      .attractions {
+        background-color: var(--beige);
+      }
+
+      /* Asymmetrical grid design */
+      .attractions-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        margin-top: 4rem;
+      }
+      @media (min-width: 768px) {
+        .attractions-grid {
+          grid-template-columns: repeat(6, 1fr);
+        }
+      }
+
+      .att-card {
+        padding: 3rem 2.5rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        min-height: 380px;
+        transition: var(--transition);
+        position: relative;
+        overflow: hidden;
+      }
+      .att-card::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        border: 1px solid rgba(0,0,0,0.05);
+        pointer-events: none;
+        transition: var(--transition);
+      }
+      .att-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 20px 45px rgba(0, 0, 0, 0.08);
+      }
+      .att-card:hover::before {
+        border-color: var(--gold);
+      }
+
+      .att-num {
+        font-family: var(--font-sans);
+        font-size: 0.85rem;
+        font-weight: 500;
+        color: var(--gold-dark);
+        letter-spacing: 0.15em;
+        margin-bottom: 2rem;
+      }
+
+      .att-header h3 {
+        font-family: var(--font-serif);
+        font-size: 2.2rem;
+        font-weight: 300;
+        line-height: 1.15;
+        margin-bottom: 1rem;
+      }
+
+      .att-body {
+        font-size: 0.9rem;
+        font-weight: 300;
+        opacity: 0.8;
+      }
+
+      /* INDIVIDUAL CARD STYLING RULES (Autorska Asymetria) */
+      
+      /* Card 1: Basen (Span 4, Dark theme) */
+      .card-1 {
+        background-color: #0b111a;
+        color: var(--white);
+        border: 1px solid rgba(236, 200, 138, 0.1);
+      }
+      .card-1 .att-num { color: var(--gold); }
+      .card-1:hover { background-color: var(--black); }
+      @media (min-width: 768px) { .card-1 { grid-column: span 4; } }
+
+      /* Card 2: Sauny (Span 2, Light Wood effect) */
+      .card-2 {
+        background-color: var(--timber);
+        color: var(--black);
+      }
+      .card-2::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        width: 120px;
+        height: 120px;
+        background: repeating-linear-gradient(45deg, rgba(0,0,0,0.02) 0px, rgba(0,0,0,0.02) 8px, transparent 8px, transparent 16px);
+      }
+      @media (min-width: 768px) { .card-2 { grid-column: span 2; } }
+
+      /* Card 3: Sala Kominkowa (Span 2, High Contrast Black) */
+      .card-3 {
+        background-color: var(--charcoal);
+        color: var(--white);
+      }
+      .card-3 .att-num { color: var(--gold); }
+      .card-3:hover { background-color: var(--black); }
+      @media (min-width: 768px) { .card-3 { grid-column: span 2; } }
+
+      /* Card 4: Regionalna Kuchnia (Span 4, Elegant Editorial Watermark) */
+      .card-4 {
+        background-color: var(--white);
+        color: var(--black);
+      }
+      .card-4::after {
+        content: 'R';
+        position: absolute;
+        bottom: -20px;
+        right: 10px;
+        font-family: var(--font-serif);
+        font-size: 11rem;
+        line-height: 1;
+        opacity: 0.03;
+        font-weight: 300;
+      }
+      @media (min-width: 768px) { .card-4 { grid-column: span 4; } }
+
+      /* Card 5: Ogród (Span 3, Botanical Delicate Frame) */
+      .card-5 {
+        background-color: var(--white);
+        color: var(--black);
+        border: 1px solid rgba(236, 200, 138, 0.2) !important;
+      }
+      @media (min-width: 768px) { .card-5 { grid-column: span 3; } }
+
+      /* Card 6: Jezioro (Span 3, Sandy Minimal) */
+      .card-6 {
+        background-color: var(--sand);
+        color: var(--black);
+      }
+      @media (min-width: 768px) { .card-6 { grid-column: span 3; } }
+
+      /* Card 7: Rowery (Span 2, Apple White Minimalist) */
+      .card-7 {
+        background-color: var(--white);
+        color: var(--black);
+        border: 1px solid rgba(0,0,0,0.06) !important;
+      }
+      @media (min-width: 768px) { .card-7 { grid-column: span 2; } }
+
+      /* Card 8: Masaże (Span 2, Delicate Rose Wood Tone) */
+      .card-8 {
+        background-color: rgba(223, 213, 198, 0.4);
+        color: var(--black);
+      }
+      @media (min-width: 768px) { .card-8 { grid-column: span 2; } }
+
+      /* Card 9: Jacuzzi - W Przygotowaniu (Span 2, Luxury Dotted Border) */
+      .card-9 {
+        background-color: var(--black);
+        color: var(--white);
+        border: 1.5px dashed var(--gold) !important;
+      }
+      .card-9 .att-num { color: var(--gold); }
+      .badge-coming-soon {
+        background-color: var(--gold);
+        color: var(--black);
+        font-size: 0.6rem;
+        text-transform: uppercase;
+        letter-spacing: 0.2em;
+        font-weight: 600;
+        padding: 0.3rem 0.8rem;
+        display: inline-block;
+        margin-top: 1rem;
+        border-radius: 2px;
+      }
+      @media (min-width: 768px) { .card-9 { grid-column: span 2; } }
+
+      /* Card 10: Kameralna Atmosfera (Span 6, Widescreen Masterpiece) */
+      .card-10 {
+        background-color: var(--white);
+        color: var(--black);
+        text-align: center;
+        align-items: center;
+        justify-content: center;
+        padding: 5rem 2.5rem;
+      }
+      .card-10 h3 {
+        font-size: 2.8rem;
+      }
+      .card-10 p {
+        max-width: 600px;
+        margin: 0 auto;
+      }
+      @media (min-width: 768px) { .card-10 { grid-column: span 6; } }
+
+      /* --- OPINIE SECTION (Premium Editorial Review Cards) --- */
+      .reviews {
+        background-color: var(--sand);
+      }
+
+      .reviews-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        margin-top: 4rem;
+      }
+      @media (min-width: 768px) {
+        .reviews-grid { grid-template-columns: repeat(3, 1fr); }
+      }
+
+      .review-card {
+        background-color: var(--white);
+        padding: 3rem 2.5rem;
+        border-left: 2px solid var(--gold);
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        box-shadow: 0 15px 40px rgba(0,0,0,0.03);
+        transition: var(--transition);
+      }
+      .review-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 25px 50px rgba(0,0,0,0.08);
+      }
+
+      .review-stars {
+        color: var(--gold);
+        font-size: 1rem;
+        margin-bottom: 1.5rem;
+        letter-spacing: 0.15em;
+      }
+
+      .review-text {
+        font-family: var(--font-serif);
+        font-style: italic;
+        font-size: 1.25rem;
+        line-height: 1.6;
+        color: var(--charcoal);
+        margin-bottom: 2rem;
+        font-weight: 300;
+      }
+
+      .review-author {
+        font-family: var(--font-sans);
+        font-size: 0.75rem;
+        text-transform: uppercase;
+        letter-spacing: 0.18em;
+        font-weight: 500;
+        color: rgba(0,0,0,0.4);
+      }
+
+      /* --- EXPANDABLE GALLERY SECTION (Pure HTML & CSS Aspect Ratio Preservation) --- */
+      .gallery {
+        background-color: var(--black);
+        color: var(--white);
+      }
+
+      /* Grid containing premium frames */
+      .gallery-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1.8rem;
+        margin-top: 4rem;
+      }
+      @media (min-width: 640px) {
+        .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+      }
+      @media (min-width: 1024px) {
+        .gallery-grid { grid-template-columns: repeat(3, 1fr); }
+      }
+
+      /* Art frame container displaying images fully centered, without crop */
+      .art-frame {
+        background-color: #0d0d0d;
+        height: 380px;
+        position: relative;
+        overflow: hidden;
+        border: 1px solid rgba(236, 200, 138, 0.12);
+        padding: 1rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: var(--transition);
+      }
+      .art-frame:hover {
+        border-color: var(--gold);
+        box-shadow: 0 15px 35px rgba(236, 200, 138, 0.12);
+      }
+
+      /* Image style adhering strictly to contain preservation */
+      .art-frame img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        transition: var(--transition);
+        pointer-events: none;
+      }
+      .art-frame:hover img {
+        transform: scale(1.02);
+      }
+
+      /* Frame metadata details */
+      .frame-caption {
+        position: absolute;
+        bottom: 1.2rem;
+        left: 1.2rem;
+        background: rgba(0, 0, 0, 0.75);
+        padding: 0.4rem 0.9rem;
+        font-size: 0.65rem;
+        font-family: var(--font-sans);
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        color: var(--gold);
+        opacity: 0;
+        transform: translateY(10px);
+        transition: var(--transition);
+        border: 1px solid rgba(236, 200, 138, 0.2);
+      }
+      .art-frame:hover .frame-caption {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* Checkbox Hack for Expandable Gallery */
+      #gallery-expand-trigger {
+        display: none;
+      }
+
+      /* Hide extra images initially */
+      .gallery-extra {
+        display: none !important;
+        opacity: 0;
+        transform: translateY(20px);
+        transition: opacity 0.8s ease, transform 0.8s ease;
+      }
+
+      /* When checkbox is checked, show extra images */
+      #gallery-expand-trigger:checked ~ .gallery-grid .gallery-extra {
+        display: flex !important;
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* Label styling for expand button */
+      .gallery-btn-wrapper {
+        text-align: center;
+        margin-top: 4.5rem;
+      }
+
+      .gallery-label-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 1.1rem 2.8rem;
+        font-family: var(--font-sans);
+        font-size: 0.8rem;
+        font-weight: 500;
+        text-transform: uppercase;
+        letter-spacing: 0.15em;
+        background-color: transparent;
+        color: var(--gold);
+        border: 1px solid var(--gold);
+        cursor: pointer;
+        transition: var(--transition);
+      }
+      .gallery-label-btn:hover {
+        background-color: var(--gold);
+        color: var(--black);
+        box-shadow: 0 10px 25px rgba(236, 200, 138, 0.2);
+        transform: translateY(-2px);
+      }
+
+      /* Hide the button when gallery is fully expanded */
+      #gallery-expand-trigger:checked ~ .gallery-btn-wrapper {
+        display: none !important;
+      }
+
+      /* --- LOKALIZACJA SECTION & MAPA --- */
+      .location {
+        background-color: var(--beige);
+      }
+
+      .map-card {
+        border-radius: 12px;
+        overflow: hidden;
+        border: 2px solid var(--gold);
+        box-shadow: 0 30px 60px rgba(0,0,0,0.08);
+        height: 480px;
+        width: 100%;
+        transition: var(--transition);
+      }
+      .map-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 40px 80px rgba(0,0,0,0.15);
+      }
+      .map-card iframe {
+        width: 100%;
+        height: 100%;
+        border: none;
+      }
+
+      .location-info {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+
+      .address-block {
+        font-family: var(--font-serif);
+        font-size: 2.2rem;
+        line-height: 1.3;
+        color: var(--black);
+        margin: 2rem 0;
+        font-weight: 300;
+      }
+
+      .contact-details {
+        margin-bottom: 2.5rem;
+        list-style: none;
+      }
+      .contact-details li {
+        margin-bottom: 0.8rem;
+        font-size: 0.95rem;
+      }
+      .contact-details strong {
+        font-weight: 500;
+        color: var(--gold-dark);
+        margin-right: 0.5rem;
+      }
+
+      /* --- CTA SECTION (Serenity Fullscreen Visual overlay) --- */
+      .cta {
+        position: relative;
+        overflow: hidden;
+        color: var(--white);
+        text-align: center;
+        padding: clamp(6rem, 12vw, 11rem) 0;
+      }
+
+      .cta-bg {
+        position: absolute;
+        inset: 0;
+        background: url('https://i.ibb.co/y981mx8/557597116-122156305964873649-4942263211220013409-n.jpg') no-repeat center center;
+        background-size: cover;
+        z-index: 1;
+        animation: kenBurns 28s ease-in-out infinite alternate;
+        will-change: transform;
+      }
+
+      .cta-overlay {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(to bottom, rgba(0,0,0,0.88), rgba(0,0,0,0.82));
+        z-index: 2;
+      }
+
+      .cta-content {
+        position: relative;
+        z-index: 3;
+        max-width: 750px;
+        margin: 0 auto;
+      }
+
+      .cta-title {
+        font-family: var(--font-serif);
+        font-size: clamp(2.5rem, 6vw, 5rem);
+        line-height: 1.1;
+        font-weight: 300;
+        margin-bottom: 1.5rem;
+      }
+
+      .cta-desc {
+        font-size: 1.15rem;
+        color: rgba(255, 255, 255, 0.85);
+        margin-bottom: 3.5rem;
+        font-weight: 300;
+      }
+
+      /* --- FOOTER (Minimalist Luxury) --- */
+      footer {
+        background-color: var(--black);
+        color: rgba(255, 255, 255, 0.5);
+        font-size: 0.75rem;
+        text-transform: uppercase;
+        letter-spacing: 0.15em;
+        border-top: 1px solid rgba(236, 200, 138, 0.1);
+        padding: 5rem 0;
+      }
+
+      .footer-layout {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 3rem;
+      }
+      @media (min-width: 768px) {
+        .footer-layout {
+          flex-direction: row;
+          justify-content: space-between;
+          align-items: center;
+        }
+      }
+
+      .footer-logo {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        color: var(--white);
+        text-decoration: none;
+      }
+      .footer-logo-circle {
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        border: 1px solid var(--gold);
+        overflow: hidden;
+      }
+      .footer-logo-circle img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .footer-links {
+        display: flex;
+        gap: 2rem;
+        list-style: none;
+      }
+      .footer-links a {
+        color: rgba(255, 255, 255, 0.6);
+        text-decoration: none;
+        transition: var(--transition);
+      }
+      .footer-links a:hover {
+        color: var(--gold);
+      }
+
+      /* --- PURE CSS BOOKING MODAL HACK --- */
+      #booking-modal-toggle {
+        display: none;
+      }
+
+      .booking-modal {
+        position: fixed;
+        inset: 0;
+        background-color: rgba(0, 0, 0, 0.88);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        z-index: 1000;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 0;
+        pointer-events: none;
+        transition: var(--transition);
+        padding: 2rem;
+      }
+
+      #booking-modal-toggle:checked ~ .booking-modal {
+        opacity: 1;
+        pointer-events: auto;
+      }
+
+      .booking-content {
+        background-color: var(--white);
+        color: var(--black);
+        width: 100%;
+        max-width: 540px;
+        border: 1px solid var(--gold);
+        padding: clamp(2rem, 5vw, 3.5rem);
+        position: relative;
+        transform: translateY(30px);
+        transition: var(--transition);
+        text-align: center;
+        box-shadow: 0 40px 80px rgba(0,0,0,0.5);
+      }
+
+      #booking-modal-toggle:checked ~ .booking-modal .booking-content {
+        transform: translateY(0);
+      }
+
+      .close-modal-btn {
+        position: absolute;
+        top: 1.5rem;
+        right: 1.5rem;
+        width: 32px;
+        height: 32px;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.5rem;
+        transition: var(--transition);
+        color: rgba(0,0,0,0.5);
+      }
+      .close-modal-btn:hover {
+        color: var(--black);
+        transform: rotate(90deg);
+      }
+
+      .modal-title {
+        font-family: var(--font-serif);
+        font-size: 2.5rem;
+        font-weight: 300;
+        margin-bottom: 1rem;
+        color: var(--black);
+      }
+
+      .modal-subtitle {
+        font-size: 0.95rem;
+        color: rgba(0,0,0,0.6);
+        margin-bottom: 2.2rem;
+        font-weight: 300;
+      }
+
+      .modal-contact-row {
+        background-color: var(--beige);
+        border: 1px solid rgba(236, 200, 138, 0.3);
+        padding: 1.5rem;
+        margin-bottom: 1.5rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+        align-items: center;
+      }
+      .modal-contact-label {
+        font-size: 0.65rem;
+        text-transform: uppercase;
+        letter-spacing: 0.2em;
+        color: var(--gold-dark);
+        font-weight: 500;
+      }
+      .modal-contact-value {
+        font-family: var(--font-serif);
+        font-size: 1.8rem;
+        text-decoration: none;
+        color: var(--black);
+        transition: var(--transition);
+      }
+      .modal-contact-value:hover {
+        color: var(--gold-dark);
+      }
+
+      .modal-fineprint {
+        font-size: 0.75rem;
+        color: rgba(0,0,0,0.5);
+        margin-top: 1.5rem;
+      }
+
+      /* --- ELEGANT KEYFRAMES & TRANSITIONS --- */
+      @keyframes kenBurns {
+        0% { transform: scale(1) translate(0, 0); }
+        100% { transform: scale(1.10) translate(-0.8%, -0.5%); }
+      }
+
+      /* --- SCROLL REVEAL UTILITIES --- */
+      .reveal {
+        opacity: 0;
+        transform: translateY(30px);
+        transition: opacity 1.2s cubic-bezier(0.16, 1, 0.3, 1), 
+                    transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+        will-change: opacity, transform;
+      }
+
+      .reveal-left {
+        opacity: 0;
+        transform: translateX(-40px);
+        transition: opacity 1.2s cubic-bezier(0.16, 1, 0.3, 1), 
+                    transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+        will-change: opacity, transform;
+      }
+
+      .reveal-right {
+        opacity: 0;
+        transform: translateX(40px);
+        transition: opacity 1.2s cubic-bezier(0.16, 1, 0.3, 1), 
+                    transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+        will-change: opacity, transform;
+      }
+
+      .reveal.active, .reveal-left.active, .reveal-right.active {
+        opacity: 1;
+        transform: translate(0, 0);
+      }
+
+      /* Staggered Delay Helpers */
+      .delay-100 { transition-delay: 100ms; }
+      .delay-200 { transition-delay: 200ms; }
+      .delay-300 { transition-delay: 300ms; }
+      .delay-400 { transition-delay: 400ms; }
+      .delay-500 { transition-delay: 500ms; }
+      .delay-600 { transition-delay: 600ms; }
+      .delay-700 { transition-delay: 700ms; }
+
+      /* Additional interactive hover effects */
+      .nav-links a:hover {
+        letter-spacing: 0.20em;
+      }
+
+      .btn {
+        position: relative;
+        overflow: hidden;
+      }
+
+      .btn::before {
+        content: '';
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 120%;
+        height: 0;
+        padding-bottom: 120%;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.15);
+        transform: translate(-50%, -50%) scale(0);
+        transition: transform 0.6s ease-out;
+        pointer-events: none;
+        z-index: 0;
+      }
+
+      .btn:hover::before {
+        transform: translate(-50%, -50%) scale(1);
+      }
+
+      .btn-gold:hover::before {
+        background: rgba(0, 0, 0, 0.05);
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- Pure CSS Toggle Checkboxes at Root Level -->
+    <input type="checkbox" id="mobile-nav-toggle" />
+    <input type="checkbox" id="booking-modal-toggle" />
+
+    <!-- --- NAVIGATION HEADER --- -->
+    <header id="header">
+      <div class="container nav-container">
+        
+        <!-- Left Desktop Links -->
+        <ul class="nav-links left">
+          <li><a href="#o-nas">O nas</a></li>
+          <li><a href="#dlaczego-warto">Dlaczego warto</a></li>
+          <li><a href="#miejsce">Miejsce</a></li>
+        </ul>
+
+        <!-- Center Brand Logo Circle -->
+        <a href="#" class="logo-frame">
+          <img src="https://i.ibb.co/PR41MdC/497906737-122101164230873649-6501371527824360355-n.jpg" alt="7 Stodoła Logo" />
+        </a>
+
+        <!-- Right Desktop Links -->
+        <ul class="nav-links right">
+          <li><a href="#atrakcje">Atrakcje</a></li>
+          <li><a href="#opinie">Opinie</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#lokalizacja">Lokalizacja</a></li>
+        </ul>
+
+        <!-- Mobile Hamburger Button -->
+        <label for="mobile-nav-toggle" class="hamburger-btn">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </label>
+
+      </div>
+    </header>
+
+    <!-- --- MOBILE NAVIGATION OVERLAY --- -->
+    <div class="mobile-menu-overlay">
+      <a href="#o-nas" onclick="document.getElementById('mobile-nav-toggle').checked = false;">O nas</a>
+      <a href="#dlaczego-warto" onclick="document.getElementById('mobile-nav-toggle').checked = false;">Dlaczego warto</a>
+      <a href="#miejsce" onclick="document.getElementById('mobile-nav-toggle').checked = false;">Miejsce</a>
+      <a href="#atrakcje" onclick="document.getElementById('mobile-nav-toggle').checked = false;">Atrakcje</a>
+      <a href="#opinie" onclick="document.getElementById('mobile-nav-toggle').checked = false;">Opinie</a>
+      <a href="#galeria" onclick="document.getElementById('mobile-nav-toggle').checked = false;">Galeria</a>
+      <a href="#lokalizacja" onclick="document.getElementById('mobile-nav-toggle').checked = false;">Lokalizacja</a>
+      <label for="booking-modal-toggle" class="btn btn-gold" style="margin-top: 1.5rem;" onclick="document.getElementById('mobile-nav-toggle').checked = false;">Zarezerwuj pobyt</label>
+    </div>
+
+    <!-- --- HERO SECTION --- -->
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <span class="hero-tag">Jedyne takie miejsce na ziemi</span>
+        <h1 class="display-title hero-title">7 Stodoła</h1>
+        <h2 class="hero-subtitle">Zatrzymaj się tam, gdzie czas płynie wolniej…</h2>
+        <p class="hero-description">
+          W samym sercu Kociewia, pośród brukowych ścieżek i wiejskiego spokoju, czeka na Ciebie kameralny hotel z duszą.
+          Klimatyczne wnętrza, regionalne smaki i ciepła gościnność — tu odpoczniesz naprawdę.
+        </p>
+        <div class="hero-btns">
+          <a href="#o-nas" class="btn btn-gold">Poznaj 7 Stodołę</a>
+          <a href="#galeria" class="btn btn-outline">Zobacz galerię</a>
+        </div>
+      </div>
+      
+      <!-- Elegant Scroll Indicator -->
+      <a href="#o-nas" class="scroll-indicator" style="z-index: 10;">
+        <span class="scroll-text">Odkryj</span>
+        <div class="scroll-track">
+          <div class="scroll-bullet"></div>
+        </div>
+      </a>
+    </section>
+
+    <!-- --- O NAS SECTION (Asymmetric Editorial Style) --- -->
+    <section id="o-nas" class="about section-padding">
+      <div class="container about-layout">
+        
+        <div class="about-text reveal-left">
+          <span class="category-tag">Kociewska Oaza</span>
+          <h2 class="section-title">Zatrzymaj się tam,<br><span class="italic text-gold">gdzie czas płynie wolniej</span></h2>
+          <p style="font-size: 1.15rem; font-weight: 300; margin-bottom: 1.8rem; color: var(--charcoal-light);">
+            Tu serce zwalnia, a dusza oddycha pełnią. Kociewska cisza otula, a każdy poranek smakuje spokojem.
+          </p>
+          
+          <!-- Large Typographic Slogans (Slow Life Signature) -->
+          <div class="slow-life-block">
+            <span class="slow-life-word slow-life-word-1">Przyjedź.</span>
+            <span class="slow-life-word slow-life-word-2">Odpocznij.</span>
+            <span class="slow-life-word slow-life-word-3">Poczuj, jak dobrze jest nic nie musieć.</span>
+          </div>
+        </div>
+
+        <div class="about-visual reveal-right" style="display: flex; justify-content: center; align-items: center;">
+          <!-- Elegant frame holding real premium photograph of the architecture -->
+          <div style="width: 100%; max-width: 440px; height: 520px; border: 1px solid rgba(236, 200, 138, 0.25); padding: 1.2rem; background-color: var(--beige); box-shadow: 0 30px 60px rgba(0,0,0,0.06); display: flex; align-items: center; justify-content: center; position: relative; transition: var(--transition);">
+            <div style="position: absolute; inset: 12px; border: 1px solid rgba(236, 200, 138, 0.4); pointer-events: none;"></div>
+            <img src="https://i.ibb.co/rjBcd8d/5.png" alt="Architektura 7 Stodoły" style="width: 100%; height: 100%; object-fit: cover; border-radius: 1px;" />
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- --- DLACZEGO WARTO SECTION (10 Premium Cards) --- -->
+    <section id="dlaczego-warto" class="amenities section-padding">
+      <div class="container">
+        <div style="text-align: center; max-width: 700px; margin: 0 auto 3rem auto;">
+          <span class="category-tag">Nasze Walory</span>
+          <h2 class="section-title">Dlaczego warto u nas być?</h2>
+          <p style="font-weight: 300; color: rgba(0,0,0,0.6);">Kameralność, wyrafinowane udogodnienia i autentyczny wiejski spokój połączone w ekskluzywny slow life.</p>
+        </div>
+
+        <div class="amenities-grid">
+          
+          <!-- Card 1: butikowy hotel -->
+          <div class="amenity-card reveal">
+            <div class="amenity-icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 4 5 12h14l3-8-7 4-3-6-3 6-7-4z" />
+                <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7H5z" />
+              </svg>
+            </div>
+            <h3 class="amenity-title">Butikowy hotel</h3>
+            <p class="amenity-desc">Kameralny charakter, prywatność i wysmakowany, niepowtarzalny styl.</p>
+          </div>
+
+          <!-- Card 2: klimatyczne pokoje -->
+          <div class="amenity-card reveal delay-100">
+            <div class="amenity-icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 20V8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v12" />
+                <path d="M2 14h20" />
+                <path d="M6 10h4" />
+                <path d="M14 10h4" />
+                <path d="M2 17h20" />
+              </svg>
+            </div>
+            <h3 class="amenity-title">Klimatyczne pokoje</h3>
+            <p class="amenity-desc">Wnętrza łączące surowość drewna z luksusowym, nowoczesnym komfortem.</p>
+          </div>
+
+          <!-- Card 3: regionalna kuchnia -->
+          <div class="amenity-card reveal delay-200">
+            <div class="amenity-icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 21a9 9 0 0 0 9-9H3a9 9 0 0 0 9 9Z" />
+                <path d="M7 21h10" />
+                <path d="M12 3v3" />
+                <path d="M16 4v2" />
+                <path d="M8 4v2" />
+              </svg>
+            </div>
+            <h3 class="amenity-title">Regionalna kuchnia</h3>
+            <p class="amenity-desc">Wykwintne smaki Kociewia tworzone w oparciu o ekologiczne produkty lokalne.</p>
+          </div>
+
+          <!-- Card 4: kryty basen -->
+          <div class="amenity-card reveal delay-300">
+            <div class="amenity-icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 6c3-1 3 1 6 0s3-1 6 0 3 1 6 0" />
+                <path d="M2 12c3-1 3 1 6 0s3-1 6 0 3 1 6 0" />
+                <path d="M2 18c3-1 3 1 6 0s3-1 6 0 3 1 6 0" />
+              </svg>
+            </div>
+            <h3 class="amenity-title">Kryty basen</h3>
+            <p class="amenity-desc">Prywatna strefa wodna z widokiem na urokliwy wiejski krajobraz.</p>
+          </div>
+
+          <!-- Card 5: sauny -->
+          <div class="amenity-card reveal delay-400">
+            <div class="amenity-icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z" />
+              </svg>
+            </div>
+            <h3 class="amenity-title">Sauny</h3>
+            <p class="amenity-desc">Głębokie oczyszczenie ciała i umysłu podczas tradycyjnych seansów.</p>
+          </div>
+
+          <!-- Card 6: strefa relaksu -->
+          <div class="amenity-card reveal">
+            <div class="amenity-icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+                <path d="M19 3v4M21 5h-4" />
+              </svg>
+            </div>
+            <h3 class="amenity-title">Strefa relaksu</h3>
+            <p class="amenity-desc">Cisza, ciepłe, stłumione światło i czas przeznaczony tylko dla siebie.</p>
+          </div>
+
+          <!-- Card 7: rowery -->
+          <div class="amenity-card reveal delay-100">
+            <div class="amenity-icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="18.5" cy="17.5" r="3.5" />
+                <circle cx="5.5" cy="17.5" r="3.5" />
+                <path d="M15 12.5 12 7.5H8" />
+                <path d="M12 7.5 9 17.5" />
+                <path d="M5.5 14h6.5" />
+                <path d="m15 12.5 1.5 5" />
+                <path d="m12 10.5 3-5.5h2.5" />
+              </svg>
+            </div>
+            <h3 class="amenity-title">Rowery</h3>
+            <p class="amenity-desc">Komfortowy sprzęt gotowy do odkrywania okolicznych tras leśnych.</p>
+          </div>
+
+          <!-- Card 8: blisko jeziora -->
+          <div class="amenity-card reveal delay-200">
+            <div class="amenity-icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="10" r="4" />
+                <path d="M12 2v2M4.93 4.93l1.41 1.41M19.07 4.93l-1.41 1.41M2 10h2M20 10h2" />
+                <path d="M2 17c2.5-1 2.5 1 5 0s2.5-1 5 0s2.5 1 5 0s2.5-1 5 0" />
+                <path d="M2 21c2.5-1 2.5 1 5 0s2.5-1 5 0s2.5 1 5 0s2.5-1 5 0" />
+              </svg>
+            </div>
+            <h3 class="amenity-title">Blisko jeziora</h3>
+            <p class="amenity-desc">Kilka kroków do czystego jeziora, idealnego na poranne wyciszenie.</p>
+          </div>
+
+          <!-- Card 9: serce Kociewia -->
+          <div class="amenity-card reveal delay-300">
+            <div class="amenity-icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 20H7l4-4H8l4-4H9l3-5 3 5h-3l4 4h-3l4 4z" />
+                <path d="M12 20v2" />
+              </svg>
+            </div>
+            <h3 class="amenity-title">Serce Kociewia</h3>
+            <p class="amenity-desc">Otoczenie prastarych borów, malowniczych pagórków i łąk.</p>
+          </div>
+
+          <!-- Card 10: przyjazne zwierzętom -->
+          <div class="amenity-card reveal delay-400">
+            <div class="amenity-icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="7.5" cy="10.5" r="2" />
+                <circle cx="10.5" cy="7.5" r="2" />
+                <circle cx="13.5" cy="7.5" r="2" />
+                <circle cx="16.5" cy="10.5" r="2" />
+                <path d="M12 13.5c-2 0-3.5 1.5-3.5 3.5 0 2.5 1.5 3.5 3.5 3.5s3.5-1 3.5-3.5c0-2-1.5-3.5-3.5-3.5z" />
+              </svg>
+            </div>
+            <h3 class="amenity-title">Przyjazne zwierzętom</h3>
+            <p class="amenity-desc">Czworonożni członkowie rodziny są u nas zawsze mile widziani.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- --- MIEJSCE SECTION (Editorial Immersive Atmosphere) --- -->
+    <section id="miejsce" class="atmosphere section-padding">
+      <div class="slats-overlay"></div>
+      
+      <div class="container atmosphere-content">
+        <div class="grid-2">
+          
+          <div class="reveal-left">
+            <span class="category-tag" style="color: var(--gold);">Klimat & Esencja</span>
+            <h2 class="section-title text-white" style="font-size: clamp(2.5rem, 5.5vw, 4.2rem);">Luksus ukryty w<br><span class="italic text-gold">prostocie i ciszy</span></h2>
+            <div class="accent-line"></div>
+            <blockquote class="atmosphere-quote">
+              "Kociewska przyroda, zapach naturalnego drewna i kamienia, wiejski klimat oraz luksus bez zbędnego przepychu."
+            </blockquote>
+          </div>
+
+          <div class="reveal-right" style="display: flex; flex-direction: column; justify-content: flex-end;">
+            <p style="font-size: 1.15rem; font-weight: 200; line-height: 1.8; color: rgba(255,255,255,0.8); margin-bottom: 2rem;">
+              W 7 Stodole odrzucamy krzykliwy blichtr. Wierzymy, że prawdziwy luksus to przestrzeń do bycia blisko natury, najwyższa jakość wykończenia i autentyczna lokalność.
+            </p>
+            <p style="font-size: 1.1rem; font-weight: 200; line-height: 1.8; color: rgba(255,255,255,0.7); margin-bottom: 3.5rem;">
+              Nasze stodoły łączą skandynawską prostotę z japońskim wyczuciem proporcji (Japandi). Dominują tu ciepłe, pachnące lasem drewno, trwały kamień i miękkie tekstylia w barwach ziemi. To idealny azyl slow life dla zmęczonych zgiełkiem codzienności.
+            </p>
+          </div>
+
+        </div>
+
+        <div class="atmosphere-grid-text reveal">
+          <div class="atmosphere-block">
+            <h3>Natura & Cisza</h3>
+            <p>Hotel położony z dala od ruchliwych dróg, w naturalnej otulinie borów i czystego jeziora kociewskiego.</p>
+          </div>
+          <div class="atmosphere-block">
+            <h3>Lokalne Rzemiosło</h3>
+            <p>Architektura stodoły wzniesiona tradycyjnymi metodami z dbałością o każdy detal i poszanowaniem środowiska.</p>
+          </div>
+          <div class="atmosphere-block">
+            <h3>Ciepła Gościnność</h3>
+            <p>Butikowy standard obsługi, w którym to Ty i Twój niezakłócony odpoczynek jesteście na pierwszym miejscu.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- --- ATRAKCJE SECTION (Individual Layout Cards) --- -->
+    <section id="atrakcje" class="attractions section-padding">
+      <div class="container">
+        
+        <div style="text-align: center; max-width: 700px; margin: 0 auto 3rem auto;">
+          <span class="category-tag">Nasza Przestrzeń</span>
+          <h2 class="section-title">Klimatyczne Atrakcje</h2>
+          <p style="font-weight: 300; color: rgba(0,0,0,0.6);">Zaprojektowane z myślą o uważności, regeneracji sił i relaksie na Twoich własnych warunkach.</p>
+        </div>
+
+        <!-- Asymmetrical grid where each card has individual styling -->
+        <div class="attractions-grid">
+          
+          <!-- Card 1: Kryty basen (Span 4, Dark) -->
+          <div class="att-card card-1 reveal">
+            <span class="att-num">01 / STREFA WODNA</span>
+            <div class="att-header">
+              <h3>Kryty basen</h3>
+              <p class="att-body">Przeszklony basen, z którego roztacza się kojący widok na ogród i naturalny krajobraz. Krystaliczna woda i kameralna atmosfera sprzyjają porannemu pływaniu oraz wieczornemu wyciszeniu.</p>
+            </div>
+          </div>
+
+          <!-- Card 2: Sauny (Span 2, Timber Slat Look) -->
+          <div class="att-card card-2 reveal delay-100">
+            <span class="att-num">02 / OCZYSZCZENIE</span>
+            <div class="att-header">
+              <h3>Sauny</h3>
+              <p class="att-body" style="color: rgba(0,0,0,0.75);">Tradycyjna sauna fińska oraz łaźnia parowa. Rytuał saunowania doskonale regeneruje ciało po aktywnym dniu na kociewskich szlakach rowerowych.</p>
+            </div>
+          </div>
+
+          <!-- Card 3: Sala kominkowa (Span 2, Charcoal) -->
+          <div class="att-card card-3 reveal delay-200">
+            <span class="att-num">03 / CIEPŁO DOMU</span>
+            <div class="att-header">
+              <h3>Sala kominkowa</h3>
+              <p class="att-body">Serce hotelu. Zapach płonącego drewna, wygodne głębokie fotele, wyselekcjonowane albumy i piwniczka z winem stworzona do długich, nocnych rozmów.</p>
+            </div>
+          </div>
+
+          <!-- Card 4: Regionalna kuchnia (Span 4, Watermark Serif) -->
+          <div class="att-card card-4 reveal">
+            <span class="att-num">04 / KULINARIA</span>
+            <div class="att-header" style="position: relative; z-index: 2;">
+              <h3>Regionalna kuchnia</h3>
+              <p class="att-body">Tradycyjne przepisy kociewskie podane w nowoczesnej, luksusowej odsłonie. Bazujemy na plonach z naszego ogrodu, leśnych grzybach, miodach z lokalnej pasieki i rybach z sąsiednich jezior.</p>
+            </div>
+          </div>
+
+          <!-- Card 5: Ogród (Span 3, Delicate Frame) -->
+          <div class="att-card card-5 reveal delay-100">
+            <span class="att-num">05 / ZIELEŃ</span>
+            <div class="att-header">
+              <h3>Ogród z duszą</h3>
+              <p class="att-body">Rozległy teren pełen starych drzew owocowych, lawendy i dzikich traw. Znajdziesz tu ukryte hamaki, zaciszne zakątki do lektury oraz wieczorne ogniska pod rozgwieżdżonym niebem.</p>
+            </div>
+          </div>
+
+          <!-- Card 6: Jezioro (Span 3, Sandy Minimal) -->
+          <div class="att-card card-6 reveal delay-200">
+            <span class="att-num">06 / NATURA</span>
+            <div class="att-header">
+              <h3>Bliskie jezioro</h3>
+              <p class="att-body">Malownicze jezioro tuż przy obiekcie. Pomost o poranku spowity mgłą to idealne miejsce na praktykę jogi, medytację lub po prostu kontemplowanie wschodzącego słońca.</p>
+            </div>
+          </div>
+
+          <!-- Card 7: Rowery (Span 2, Apple Minimal) -->
+          <div class="att-card card-7 reveal">
+            <span class="att-num">07 / REKREACJA</span>
+            <div class="att-header">
+              <h3>Rowery</h3>
+              <p class="att-body">Przygotowaliśmy dla naszych gości klasyczne oraz elektryczne rowery. Okoliczne bory skrywają dziesiątki kilometrów urokliwych i pustych ścieżek rekreacyjnych.</p>
+            </div>
+          </div>
+
+          <!-- Card 8: Masaże (Span 2, Soft Sand/Rose Wood) -->
+          <div class="att-card card-8 reveal delay-100">
+            <span class="att-num">08 / RYTUAŁY</span>
+            <div class="att-header">
+              <h3>Masaże</h3>
+              <p class="att-body">Autorskie zabiegi relaksacyjne wykonywane przy użyciu naturalnych olejów tłoczonych na zimno, ziół z Kociewia oraz ciepłych kamieni rzecznych.</p>
+            </div>
+          </div>
+
+          <!-- Card 9: Jacuzzi - W Przygotowaniu (Span 2, Dotted) -->
+          <div class="att-card card-9 reveal delay-200">
+            <div>
+              <span class="att-num">09 / NOWOŚĆ</span>
+              <br/>
+              <span class="badge-coming-soon">W przygotowaniu</span>
+            </div>
+            <div class="att-header">
+              <h3>Zewnętrzne Jacuzzi</h3>
+              <p class="att-body" style="opacity: 0.7;">Całoroczne, podgrzewane jacuzzi opalane drewnem pod gołym niebem. Niezapomniane chwile relaksu z widokiem na korony kociewskich sosen.</p>
+            </div>
+          </div>
+
+          <!-- Card 10: Kameralna atmosfera (Span 6, Editorial Banner) -->
+          <div class="att-card card-10 reveal">
+            <span class="att-num" style="margin-bottom: 1.5rem;">10 / SPOKÓJ DUCHA</span>
+            <h3 class="serif" style="margin-bottom: 1rem; letter-spacing: -0.01em;">Kameralna atmosfera</h3>
+            <p class="att-body" style="font-size: 1.05rem; max-width: 650px; line-height: 1.8;">
+              Brak masowego turysty i zgiełku. W 7 Stodole dbamy o absolutną ciszę i poszanowanie prywatności każdego z naszych gości. To miejsce, które sprzyja powrotowi do siebie.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- --- OPINIE SECTION (Premium Editorial Review Cards) --- -->
+    <section id="opinie" class="reviews section-padding">
+      <div class="container">
+        <div style="text-align: center; max-width: 700px; margin: 0 auto 3rem auto;">
+          <span class="category-tag">Słowa Naszych Gości</span>
+          <h2 class="section-title">Księga Gości</h2>
+          <p style="font-weight: 300; color: rgba(0,0,0,0.6);">Doświadczenia i chwile zatrzymane w pamięci przez tych, którzy nas odwiedzili.</p>
+        </div>
+
+        <div class="reviews-grid">
+          
+          <!-- Review 1 -->
+          <div class="review-card reveal">
+            <div>
+              <div class="review-stars">★★★★★</div>
+              <p class="review-text">
+                "Piękne, spokojne miejsce na uciszenie się. Piwniczka zaopatrzona w wino, spory kryty basen, niezłe sauny, jedzenie w dużej części z lokalnych produktów."
+              </p>
+            </div>
+            <span class="review-author">— Anna M., Warszawa</span>
+          </div>
+
+          <!-- Review 2 -->
+          <div class="review-card reveal delay-100">
+            <div>
+              <div class="review-stars">★★★★★</div>
+              <p class="review-text">
+                "Stodoła to absolutnie wyjątkowe miejsce. Hotel butikowy z duszą, gdzie każdy detal jest dopracowany."
+              </p>
+            </div>
+            <span class="review-author">— Tomasz K., Gdańsk</span>
+          </div>
+
+          <!-- Review 3 -->
+          <div class="review-card reveal delay-200">
+            <div>
+              <div class="review-stars">★★★★★</div>
+              <p class="review-text">
+                "Fantastyczne miejsce! Klimatyczne wnętrza, świetna obsługa, basen, sauny, ogród, rowery, pyszne jedzenie i atmosfera, do której chce się wracać."
+              </p>
+            </div>
+            <span class="review-author">— Marta i Paweł, Poznań</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- --- EXPANDABLE GALLERY SECTION (Pure HTML & CSS Aspect Ratio Preservation) --- -->
+    <section id="galeria" class="gallery section-padding">
+      <div class="container">
+        
+        <div style="text-align: center; max-width: 700px; margin: 0 auto 3rem auto;">
+          <span class="category-tag" style="color: var(--gold);">Galeria Kadrów</span>
+          <h2 class="section-title text-white">Odkryj 7 Stodołę</h2>
+          <p style="font-weight: 200; color: rgba(255,255,255,0.6);">Każde zdjęcie przedstawia autentyczne kadry naszych stoisk, wnętrz i otoczenia bez ulepszeń.</p>
+        </div>
+
+        <!-- Expandable Gallery Checkbox Hack -->
+        <input type="checkbox" id="gallery-expand-trigger" />
+
+        <div class="gallery-grid">
+          
+          <!-- Image 1 -->
+          <div class="art-frame reveal">
+            <img src="https://i.ibb.co/9krxWTgR/9.png" alt="7 Stodoła Wnętrze 1" />
+            <span class="frame-caption">Klimatyczny Salon</span>
+          </div>
+
+          <!-- Image 2 -->
+          <div class="art-frame reveal delay-100">
+            <img src="https://i.ibb.co/8nQRgq7f/8.png" alt="7 Stodoła Wnętrze 2" />
+            <span class="frame-caption">Sypialnia z widokiem</span>
+          </div>
+
+          <!-- Image 3 -->
+          <div class="art-frame reveal delay-200">
+            <img src="https://i.ibb.co/TDSkc3qS/7.png" alt="7 Stodoła Basen" />
+            <span class="frame-caption">Kryty Basen</span>
+          </div>
+
+          <!-- Image 4 -->
+          <div class="art-frame reveal">
+            <img src="https://i.ibb.co/ZRsG3RWW/6.png" alt="7 Stodoła Sauna" />
+            <span class="frame-caption">Strefa Saun</span>
+          </div>
+
+          <!-- Image 5 -->
+          <div class="art-frame reveal delay-100">
+            <img src="https://i.ibb.co/rjBcd8d/5.png" alt="7 Stodoła Architektura" />
+            <span class="frame-caption">Architektura Stodoły</span>
+          </div>
+
+          <!-- Image 6 -->
+          <div class="art-frame reveal delay-200">
+            <img src="https://i.ibb.co/20MVHKnz/4.png" alt="7 Stodoła Otoczenie" />
+            <span class="frame-caption">Wiejskie Ścieżki</span>
+          </div>
+
+          <!-- EXTRA IMAGES HELD BY CHECKBOX (Initially Hidden, Smooth Fade-in CSS) -->
+          
+          <!-- Image 7 -->
+          <div class="art-frame gallery-extra">
+            <img src="https://i.ibb.co/jkVRq9BD/3.png" alt="7 Stodoła Ogród" />
+            <span class="frame-caption">Zaciszny Ogród</span>
+          </div>
+
+          <!-- Image 8 -->
+          <div class="art-frame gallery-extra">
+            <img src="https://i.ibb.co/5x2S1VxD/2.png" alt="7 Stodoła Detale" />
+            <span class="frame-caption">Dopracowane Detale</span>
+          </div>
+
+          <!-- Image 9 -->
+          <div class="art-frame gallery-extra">
+            <img src="https://i.ibb.co/MkXjGZy9/1.png" alt="7 Stodoła Kuchnia" />
+            <span class="frame-caption">Regionalne Smaki</span>
+          </div>
+
+        </div>
+
+        <!-- Button to trigger gallery expand -->
+        <div class="gallery-btn-wrapper">
+          <label for="gallery-expand-trigger" class="gallery-label-btn">Odkryj więcej wnętrz</label>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- --- LOKALIZACJA SECTION & MAPA --- -->
+    <section id="lokalizacja" class="location section-padding">
+      <div class="container">
+        <div class="grid-2">
+          
+          <div class="location-info">
+            <span class="category-tag">Nasze Położenie</span>
+            <h2 class="section-title">Pośród natury Kociewia</h2>
+            <p style="font-weight: 300; color: rgba(0,0,0,0.6); max-width: 500px;">
+              7 Stodoła położona jest w malowniczej, cichej miejscowości Osiek, blisko lasów i czystego jeziora kociewskiego. To doskonała baza wypadowa na piesze i rowerowe wycieczki w bory, a jednocześnie odizolowana oaza luksusu i prywatności.
+            </p>
+            
+            <p class="address-block">
+              Za Jeziorem 7<br>
+              83-221 Osiek
+            </p>
+
+            <ul class="contact-details">
+              <li><strong>Telefon:</strong> +48 500 600 700</li>
+              <li><strong>Email:</strong> rezerwacje@7stodola.pl</li>
+              <li><strong>Social:</strong> @7stodola_hotel</li>
+            </ul>
+
+            <div>
+              <label for="booking-modal-toggle" class="btn btn-gold">Napisz lub zadzwoń</label>
+            </div>
+          </div>
+
+          <!-- Premium map container with iframe -->
+          <div class="map-card">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2360.997038137174!2d18.500609712741262!3d53.71831514671109!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x470294c3030be4b5%3A0xa450ad291de34310!2sStodo%C5%82a%207-%20Hotel%20butikowy!5e0!3m2!1spl!2spl!4v1783501255063!5m2!1spl!2spl" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- --- CTA BOOKING BARN --- -->
+    <section class="cta">
+      <div class="cta-bg"></div>
+      <div class="cta-overlay"></div>
+      <div class="container cta-content">
+        <h2 class="cta-title">Odpocznij naprawdę.</h2>
+        <p class="cta-desc">Pozwól sobie na chwilę ciszy, bliskości natury i luksusu ukrytego w sercu malowniczego Kociewia.</p>
+        <div class="hero-btns">
+          <label for="booking-modal-toggle" class="btn btn-gold">Zaplanuj pobyt</label>
+          <a href="#lokalizacja" class="btn btn-outline">Zobacz lokalizację</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- --- FOOTER --- -->
+    <footer>
+      <div class="container footer-layout">
+        
+        <a href="#" class="footer-logo">
+          <div class="footer-logo-circle">
+            <img src="https://i.ibb.co/PR41MdC/497906737-122101164230873649-6501371527824360355-n.jpg" alt="7 Stodoła Logo" />
+          </div>
+          <span class="serif" style="font-size: 1.25rem; letter-spacing: 0.12em; font-weight: 300;">7 Stodoła</span>
+        </a>
+
+        <div style="font-size: 0.7rem; font-weight: 300; letter-spacing: 0.15em; color: rgba(255,255,255,0.4);">
+          © 2026 7 Stodoła. Jedyne takie miejsce na ziemi.
+        </div>
+
+        <ul class="footer-links">
+          <li><a href="#o-nas">O nas</a></li>
+          <li><a href="#atrakcje">Atrakcje</a></li>
+          <li><a href="#lokalizacja">Lokalizacja</a></li>
+        </ul>
+
+      </div>
+    </footer>
+
+    <!-- --- PURE CSS BOOKING MODAL PANEL --- -->
+    <div class="booking-modal">
+      <div class="booking-content">
+        <label for="booking-modal-toggle" class="close-modal-btn">✕</label>
+        
+        <span class="category-tag">Zapytanie o Rezerwację</span>
+        <h3 class="modal-title">Zaplanuj Swój Pobyt</h3>
+        <p class="modal-subtitle">Napisz do nas lub zadzwoń bezpośrednio. Pomożemy Ci wybrać najlepszy termin i idealny pokój stodoły.</p>
+        
+        <div class="modal-contact-row">
+          <span class="modal-contact-label">Zadzwoń bezpośrednio</span>
+          <a href="tel:+48500600700" class="modal-contact-value">+48 500 600 700</a>
+        </div>
+
+        <div class="modal-contact-row">
+          <span class="modal-contact-label">Napisz wiadomość e-mail</span>
+          <a href="mailto:rezerwacje@7stodola.pl" class="modal-contact-value">rezerwacje@7stodola.pl</a>
+        </div>
+
+        <p class="modal-fineprint">Chętnie odpowiemy na wszystkie pytania dotyczące basenu, saun, kuchni regionalnej oraz pobytów ze zwierzętami.</p>
+        
+        <label for="booking-modal-toggle" class="btn btn-gold" style="margin-top: 1.5rem; width: 100%;">Powrót do strony</label>
+      </div>
+    </div>
+
+    <!-- Scroll-controlled sticky navbar class inject (Inline safe effect) -->
+    <script>
+      // Subtle header dynamic behavior
+      window.addEventListener('scroll', function() {
+        const header = document.getElementById('header');
+        if (window.scrollY > 50) {
+          header.classList.add('scrolled');
+        } else {
+          header.classList.remove('scrolled');
+        }
+      });
+
+      // Smooth premium scroll-reveal observer
+      document.addEventListener('DOMContentLoaded', function() {
+        const revealElements = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+        
+        const observerOptions = {
+          root: null,
+          rootMargin: '0px -10% -8% 0px', // Trigger slightly before element enters completely
+          threshold: 0.12
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('active');
+              observer.unobserve(entry.target); // Reveal only once for clean premium presentation
+            }
+          });
+        }, observerOptions);
+
+        revealElements.forEach(el => observer.observe(el));
+      });
+    </script>
+  </body>
+</html>
